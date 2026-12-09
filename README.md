@@ -6,8 +6,10 @@ Các kiến thức đã học
 Token và Tokenizer
 Tại Sao Tiếng Việt lại tốn hơn Tiếng Anh
 Embedding 
-Transformer ( chưa hiểu rõ khái niệm )
+Transformer ( mới tiếp xúc )
 cách tính chi phí claude ( phí đầu vào phí đầu ra )
+bài tập thực hành helloclaude.py
+mục đích: print từng dòng ra để hiểu claude nó trả những gì 
 client.messages.create(...)
   → gửi system + messages tới gateway → Claude
   → tách token        (đếm vào input_tokens, tính tiền input)
