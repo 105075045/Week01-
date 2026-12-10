@@ -70,5 +70,6 @@ hiểu cách llm được tạo ra và sinh ngôn ngữ
 temperatue cơ chế và ứng dụng chỉnh: t thấp thì ưu tiên chọn các token tiếp theo có chấm điểm cao trong bảng xếp hạng, t cao thì tăng cơ hội cho token xếp thấp hơn trong bảng xếp hạng
 top-p cơ chế và ứng dụng: bỏ các token có chấm điểm thấp trong bxh p càng thấp thì càng cắt bỏ các token có điểm thấp càng cao càng đa dạng
 top-k cơ chế và ứng dụng: chỉ giữ lại các token có điểm cao trong bxh top k càng cao thì càng đa dạng từ hơn
+( mô hình claude chỉ dùng được top-k/p hoặc temperatue riêng, không dùng chúng cùng lúc được)
 giới hạn llm: không nhớ ttin ( vòng lặp message list để giải quyết) , bịa đặt thông tin do thiếu dữ liệu (rag để giải quyết), thấy được lượng token nhất định (không nên nhồi nhét quá nhiều thông tin), các model phiên bản cũ hơn có thể thiếu các kiến thức 
 mới do nó chỉ có kiến thức ở thời điểm đó
