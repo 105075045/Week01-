@@ -4,25 +4,29 @@ import os
 import anthropic
 from dotenv import load_dotenv
 
-# Đọc .env. override=True để giá trị trong .env thắng biến môi trường cũ trên máy
+
 load_dotenv(override=True)
 
-# Client tự đọc ANTHROPIC_API_KEY và ANTHROPIC_BASE_URL từ môi trường
+
 client = anthropic.Anthropic()
 MODEL = os.environ["ANTHROPIC_MODEL_ID"]
 
+
+
 response = client.messages.create(
     model=MODEL,
-    max_tokens=2000,  # bắt buộc với Claude: số token tối đa cho câu trả lời
+    max_tokens=2000,  
     system="Bạn là trợ giảng AI, trả lời bằng tiếng Việt, ngắn gọn.",
     messages=[
         {"role": "user", "content": "Giải thích LLM là gì trong 3 câu, cho sinh viên năm nhất."}
     ],
+    # extra_body={"temperature": 0.7,},     # mô hình này chỉ cho dùng 1 trong 2   
+    extra_body={"top_p": 0.2, "top_k": 5,},  # mô hình này chỉ cho dùng 1 trong 2
+  
 )
 
-
-print(response.model_dump_json(indent=2))
-print(f"Content: {response}")
+# print(response.model_dump_json(indent=2))
+# print(f"Content: {response}")
 for block in response.content:
     if block.type == "text":
         print(block.text)
