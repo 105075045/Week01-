@@ -22,7 +22,7 @@ response = client.messages.create(
     ],
     # extra_body={"temperature": 0.7,},     # mô hình này chỉ cho dùng 1 trong 2   
     extra_body={"top_p": 0.2, "top_k": 5,},  # mô hình này chỉ cho dùng 1 trong 2
-  
+#     reasoning={"effort": "medium", "depth": "medium", "breadth": "medium", "clarity": "high", "accuracy": "high", "creativity": "medium", "conciseness": "high", "relevance": "high", "coherence": "high", "engagement": "medium",}
 )
 
 # print(response.model_dump_json(indent=2))

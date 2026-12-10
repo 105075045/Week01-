@@ -75,3 +75,8 @@ giới hạn llm: không nhớ ttin ( vòng lặp message list để giải quy�
 mới do nó chỉ có kiến thức ở thời điểm đó
 
 code: chủ yếu chỉnh các thông số temperatue, top k/p để quan sát cách claude trả lời ntn
+
+nội dung cần tìm hiểu thêm:
+reasoning
+streaming
+hiểu kĩ cấu trúc dữ liệu llm trả ra
