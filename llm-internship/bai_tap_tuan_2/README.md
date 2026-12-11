@@ -129,3 +129,9 @@ xem xét đặc tính, mức độ thông minh của các mô hình để áp d�
 
 chạy các bài code mẫu để quan sát các sự khác biệt của khác khái niệm trên khi ứng dụng vào code
 
+mục tiêu tuần tiếp theo:
+
+xây dựng chat box giao diện hoàn chỉnh
+
+lưu thông tin lịch sử vào csdl sql
+
