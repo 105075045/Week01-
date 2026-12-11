@@ -20,16 +20,17 @@ response = client.messages.create(
     messages=[
         {"role": "user", "content": "Giải thích LLM là gì trong 3 câu, cho sinh viên năm nhất."}
     ],
-    # extra_body={"temperature": 0.7,},     # mô hình này chỉ cho dùng 1 trong 2   
-    extra_body={"top_p": 0.2, "top_k": 5,},  # mô hình này chỉ cho dùng 1 trong 2
-#     reasoning={"effort": "medium", "depth": "medium", "breadth": "medium", "clarity": "high", "accuracy": "high", "creativity": "medium", "conciseness": "high", "relevance": "high", "coherence": "high", "engagement": "medium",}
+    extra_body={"temperature": 0.2,},     # mô hình này chỉ cho dùng 1 trong 2 
+    output_config={"effort": "high"}, 
+    # extra_body={"top_p": 0.2, "top_k": 5,},  # mô hình này chỉ cho dùng 1 trong 2
+
 )
 
-# print(response.model_dump_json(indent=2))
+print(response.model_dump_json(indent=2))
 # print(f"Content: {response}")
-for block in response.content:
-    if block.type == "text":
-        print(block.text)
+# for block in response.content:
+#     if block.type == "text":
+#         print(block.text)
 
 print(f"Token vào: {response.usage.input_tokens}, token ra: {response.usage.output_tokens}")
 print(f"Lý do dừng: {response.stop_reason}")
