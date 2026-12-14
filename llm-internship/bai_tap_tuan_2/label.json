@@ -1,0 +1,84 @@
+[
+  {
+    "company": "Gameloft",
+    "location": "Hồ Chí Minh",
+    "education": "Đại học",
+    "positions": [
+      { "title": "Sound Designer Intern", "salary_min": 6000000, "salary_max": 6000000, "currency": "VND" }
+    ]
+  },
+  {
+    "company": null,
+    "location": "Hồ Chí Minh",
+    "education": "Trung cấp",
+    "positions": [
+      { "title": "Thực tập sinh tư vấn bán giải pháp phần mềm", "salary_min": 4000000, "salary_max": 10000000, "currency": "VND" }
+    ]
+  },
+  {
+    "company": null,
+    "location": "Hồ Chí Minh",
+    "education": "Trung cấp",
+    "positions": [
+      { "title": "Nhân Viên Triển Khai Phần Mềm/Website", "salary_min": 10000000, "salary_max": 15000000, "currency": "VND" }
+    ]
+  },
+  {
+    "company": null,
+    "location": "Hồ Chí Minh",
+    "education": "Đại học",
+    "positions": [
+      { "title": "Thực Tập Sinh Chuyển Đổi Số", "salary_min": 4000000, "salary_max": 4000000, "currency": "VND" }
+    ]
+  },
+  {
+    "company": "INNOTECH",
+    "location": "Hồ Chí Minh",
+    "education": null,
+    "positions": [
+      { "title": "AI Engineer Intern", "salary_min": null, "salary_max": null, "currency": null }
+    ]
+  },
+  {
+    "company": "Northbridge Analytics Pte. Ltd.",
+    "location": "Hồ Chí Minh",
+    "education": null,
+    "positions": [
+      { "title": "Junior Machine Learning Intern", "salary_min": 300, "salary_max": 400, "currency": "USD" }
+    ]
+  },
+  {
+    "company": "Triumph International Vietnam",
+    "location": "Hồ Chí Minh",
+    "education": null,
+    "positions": [
+      { "title": "HR Intern", "salary_min": null, "salary_max": null, "currency": null }
+    ]
+  },
+  {
+    "company": "Công ty TNHH Công Nghệ Lam Sơn AI",
+    "location": "Hồ Chí Minh",
+    "education": null,
+    "positions": [
+      { "title": "Thực Tập Sinh AI/Python", "salary_min": 0, "salary_max": 0, "currency": "VND" }
+    ]
+  },
+  {
+    "company": "Công ty Cổ phần Phần mềm Đông Phong",
+    "location": "Hà Nội",
+    "education": "Cao đẳng",
+    "positions": [
+      { "title": "Backend Intern", "salary_min": null, "salary_max": null, "currency": null }
+    ]
+  },
+  {
+    "company": "Công ty TNHH Giải Pháp Số Bạch Đằng",
+    "location": "Đà Nẵng",
+    "education": null,
+    "positions": [
+      { "title": "AI Engineer Intern", "salary_min": 5000000, "salary_max": 5000000, "currency": "VND" },
+      { "title": "Frontend Intern",    "salary_min": 3000000, "salary_max": 3000000, "currency": "VND" },
+      { "title": "QA/Tester Intern",   "salary_min": 0,       "salary_max": 0,       "currency": "VND" }
+    ]
+  }
+]

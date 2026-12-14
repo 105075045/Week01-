@@ -1,0 +1,37 @@
+Thực Tập Sinh AI/Python (Không Lương - Hỗ Trợ Mộc Thực Tập)
+Tổng quan
+Yêu cầu:
+Không yêu cầu kinh nghiệm
+Đại học trở lên
+Chuyên môn:
+IT - Phần mềm
+Trí tuệ nhân tạo
+Mô tả công việc
+Hỗ trợ team xây dựng chatbot chăm sóc khách hàng sử dụng LLM (Claude, GPT).
+Viết prompt, thử nghiệm và đánh giá chất lượng câu trả lời của chatbot.
+Thu thập và làm sạch dữ liệu hỏi đáp từ khách hàng.
+Viết script Python tự động hóa các tác vụ xử lý dữ liệu.
+Tham gia họp team hằng tuần và báo cáo tiến độ.
+Yêu cầu ứng viên
+Sinh viên năm 3, năm 4 ngành CNTT, Khoa học máy tính, Khoa học dữ liệu.
+Biết Python cơ bản, có hiểu biết về API là lợi thế.
+Ham học hỏi, chủ động, có thể làm tối thiểu 4 buổi/tuần.
+Kiến thức ngành
+IT - Phần mềm, Trí tuệ nhân tạo
+Kỹ năng cần có
+Python, Prompt Engineering
+Kỹ năng nên có
+Git, SQL, REST API
+Quyền lợi ứng viên
+Đây là vị trí thực tập KHÔNG LƯƠNG.
+Hỗ trợ đóng mộc, xác nhận và nhận xét báo cáo thực tập.
+Được mentor 1-1 bởi AI Engineer có kinh nghiệm.
+Được cấp tài khoản API để thực hành.
+Cơ hội trở thành nhân viên chính thức sau 3 tháng nếu hoàn thành tốt.
+Địa điểm và thời gian
+Địa điểm làm việc
+Hồ Chí Minh: Tầng 5, Tòa nhà Minh Khoa, 12 Đường số 7, Phường Thủ Đức
+Thời gian làm việc
+Thứ 2 - Thứ 6 (từ 08:30 đến 17:30), linh hoạt theo lịch học
+Cách thức ứng tuyển
+Gửi CV và link GitHub về email tuyển dụng của Công ty TNHH Công Nghệ Lam Sơn AI.

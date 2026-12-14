@@ -135,3 +135,24 @@ xây dựng chat box giao diện hoàn chỉnh
 
 lưu thông tin lịch sử vào csdl sql
 
+------------------------------------------------------------------
+ngày 4
+
+structure output
+
+làm bài tập 2
+
+Yêu cầu gốc của lộ trình: "viết prompt trích xuất thông tin từ 10 tin tuyển dụng thực tập thành JSON; đếm số lần model trả đúng schema và cải tiến prompt đến khi đạt 10/10". Vì structured output của API gần như luôn cho đúng schema, bài này nâng mục tiêu lên mức dùng khi đi làm: đúng schema 10/10 VÀ đúng nội dung từng trường ≥ 95%, đo bằng script tự động. Đây là phiên bản nhỏ của eval, kỹ năng sẽ quay lại ở tuần 5 (đánh giá RAG) và tuần 11 (đánh giá agent).
+Bước 1. Thu thập dữ liệu (1 giờ). Copy 10 tin thực tập thật từ TopCV, ITviec, Facebook group, trang công ty vào jobs/01.txt … jobs/10.txt. Cố tình chọn đa dạng: ít nhất 2 tin tiếng Anh, 2 tin không ghi lương, 1 tin lương "thỏa thuận", 1 tin viết cẩu thả kiểu Facebook, 1 tin có nhiều vị trí.
+Bước 2. Tự gán nhãn đáp án (1,5 giờ). Viết tay gold/01.json … gold/10.json theo schema JobPost. Bước này chán nhưng quan trọng nhất: khi gán nhãn bạn sẽ phát hiện chính mình cũng phân vân ("Remote 2 ngày" là hybrid hay remote?). Mỗi lần phân vân, ghi quy ước vào description của schema hoặc system prompt.
+Bước 3. Viết script chấm run_eval.py (code khung bên dưới).
+Bước 4. Vòng cải tiến. Chạy v1 → đọc từng trường sai → đoán nguyên nhân → sửa một thứ (prompt, description, thêm 1 ví dụ) → chạy lại. Mỗi lần sửa là một phiên bản mới.
+Bước 5. Báo cáo trong README: bảng các phiên bản và điểm số, 3 lỗi thú vị nhất và cách sửa.
+
+tự code file gửi các ttin tuyển dụng, đánh giá kết quả và tự thiết kế schema
+
+lỗi chính gặp phải:
+thiếu salary max min, claude trả kqua null khi gặp th này (đã sửa)
+thiếu trường currency, claude sẽ tự động chuyển sang tiền vnd khi gặp th này (ko tối ưu nên thêm trường currency) (đã sửa)
+mâu thuẫn giữa mô tả địa điểm của claude và label  
+

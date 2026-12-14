@@ -1,0 +1,26 @@
+🚀 INNOTECH TUYỂN DỤNG | AI ENGINEER INTERN
+Bạn yêu thích AI, muốn khám phá sức mạnh của LLM, RAG và AI Agent? Bạn đang tìm kiếm cơ hội tham gia vào những dự án AI thực tế?
+Gia nhập INNOTECH để cùng phát triển nền tảng Multi-Agent AI và nâng cao năng lực chuyên môn ngay từ khi còn trên ghế nhà trường!
+💻 VỊ TRÍ: AI ENGINEER INTERN
+🔎 Bạn sẽ tham gia:
+Phát triển workflow xử lý yêu cầu người dùng, phân tích tài liệu, RAG và AI Agent.
+Làm việc với các mô hình LLM, tối ưu prompt và đánh giá chất lượng AI.
+Phát triển Backend API với FastAPI.
+Xử lý dữ liệu, embedding, vector search.
+Phối hợp triển khai dịch vụ AI với Docker và Linux.
+🎯 INNOTECH TÌM KIẾM:
+Sinh viên năm 3 hoặc năm 4 ngành CNTT, Khoa học máy tính hoặc các ngành liên quan.
+Có kiến thức Python và nền tảng AI/LLM, Machine Learning, Deep Learning.
+Có hiểu biết về RAG, Embeddings, Vector Search.
+Có 1–2 dự án AI/ML thực tế (học thuật, cá nhân hoặc freelance).
+Có kiến thức cơ bản về Docker, Linux và Git/GitLab.
+🎁 QUYỀN LỢI:
+Được đào tạo chuyên sâu về AI/LLM/RAG.
+Được hướng dẫn trực tiếp bởi đội ngũ AI Engineer giàu kinh nghiệm.
+Tham gia các dự án AI thực tế của công ty.
+Cơ hội trở thành nhân viên chính thức sau kỳ thực tập.
+📍 Địa điểm: Đông Hòa, TP. Hồ Chí Minh (gần Làng Đại học Quốc gia)
+🕗 Thời gian: Thứ 2 – Thứ 6 | 8:30 – 17:30
+✨ Nếu bạn sẵn sàng thử sức với những công nghệ AI mới và muốn phát triển sự nghiệp trong lĩnh vực AI, INNOTECH chờ bạn!
+📩 Ứng tuyển ngay:
+Zalo: 0369.685.295_Phương Vy

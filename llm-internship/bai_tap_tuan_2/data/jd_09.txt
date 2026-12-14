@@ -1,0 +1,37 @@
+Backend Intern (Python/FastAPI)
+Công ty Cổ phần Phần mềm Đông Phong
+Tổng quan
+Yêu cầu:
+Không yêu cầu kinh nghiệm
+Cao đẳng trở lên
+Chuyên môn:
+IT - Phần mềm
+Backend Developer
+Mô tả công việc
+Tham gia phát triển API cho hệ thống quản lý đơn hàng nội bộ.
+Viết unit test cho các module có sẵn.
+Đọc tài liệu kỹ thuật và hỗ trợ sửa lỗi dưới sự hướng dẫn của Senior.
+Tìm hiểu và tích hợp API của các dịch vụ AI vào sản phẩm.
+Yêu cầu ứng viên
+Sinh viên năm cuối ngành CNTT hoặc liên quan.
+Nắm vững Python, hiểu cơ bản về HTTP và JSON.
+Biết sử dụng Git.
+Có project cá nhân trên GitHub là điểm cộng lớn.
+Kiến thức ngành
+IT - Phần mềm
+Kỹ năng cần có
+Python, FastAPI, Git
+Kỹ năng nên có
+Docker, PostgreSQL
+Quyền lợi ứng viên
+Được đào tạo bài bản theo quy trình phát triển phần mềm chuyên nghiệp.
+Hỗ trợ xác nhận thực tập cho nhà trường.
+Laptop được cấp trong thời gian thực tập.
+Môi trường trẻ, không OT.
+Địa điểm và thời gian
+Địa điểm làm việc
+Hà Nội: Tầng 8, Tòa nhà Phúc Lâm, 88 Trần Duy Hưng, Phường Trung Hòa
+Thời gian làm việc
+Thứ 2 - Thứ 6 (từ 09:00 đến 18:00)
+Cách thức ứng tuyển
+Ứng viên nộp hồ sơ trực tuyến bằng cách bấm Ứng tuyển ngay dưới đây.

@@ -1,0 +1,33 @@
+Junior Machine Learning Intern – Remote-friendly
+Northbridge Analytics Pte. Ltd. (Vietnam Branch)
+
+About the role
+We are looking for a motivated ML intern to join our Data Platform team for a 6-month internship starting February 2027.
+
+What you will do
+- Build and evaluate RAG prototypes using LLM APIs and vector databases.
+- Clean, label and version datasets for model evaluation.
+- Write internal documentation and present findings at bi-weekly demos.
+- Pair with senior engineers on code reviews.
+
+What we are looking for
+- 3rd or 4th year student in Computer Science, Data Science or a related field.
+- Solid Python skills; experience with pandas and Jupyter.
+- Basic understanding of embeddings and vector search.
+- Good written English (our team works across 4 time zones).
+- Nice to have: LangChain or LlamaIndex, Docker, any open-source contribution.
+
+What we offer
+- Monthly stipend: USD 300 – 400, depending on experience.
+- Hybrid setup: 2 days/week at the office, the rest remote.
+- MacBook provided during the internship.
+- Return offer for strong performers.
+
+Location
+Ho Chi Minh City – District 1 office (Hybrid)
+
+Working hours
+Mon – Fri, 9:00 AM – 6:00 PM (GMT+7), flexible core hours 10 AM – 4 PM
+
+How to apply
+Submit your CV and GitHub profile by 31 Jan 2027. Please mention "ML Intern 2027" in the subject line.

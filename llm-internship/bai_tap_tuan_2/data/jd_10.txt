@@ -1,0 +1,48 @@
+[HOT] Tuyển Thực Tập Sinh Công Nghệ Đợt 1/2027 - 3 Vị Trí
+Công ty TNHH Giải Pháp Số Bạch Đằng
+Tổng quan
+Yêu cầu:
+Không yêu cầu kinh nghiệm
+Đại học trở lên
+Chuyên môn:
+IT - Phần mềm
+Trí tuệ nhân tạo
+Kiểm thử phần mềm
+Mô tả công việc
+Công ty đang mở đợt tuyển thực tập sinh cho 3 vị trí sau:
+
+1. AI Engineer Intern (SL: 2)
+- Xây dựng pipeline trích xuất thông tin từ hóa đơn, hợp đồng bằng LLM.
+- Viết và tối ưu prompt, đánh giá độ chính xác của mô hình.
+- Yêu cầu: Python, hiểu biết về LLM API (OpenAI, Claude, Gemini), biết Pydantic là lợi thế.
+
+2. Frontend Intern (SL: 1)
+- Phát triển giao diện dashboard bằng ReactJS.
+- Phối hợp với Backend để tích hợp API.
+- Yêu cầu: HTML, CSS, JavaScript, ReactJS cơ bản.
+
+3. QA/Tester Intern (SL: 3)
+- Viết test case, kiểm thử thủ công các chức năng web.
+- Ghi nhận và theo dõi bug trên Jira.
+- Yêu cầu: Tư duy logic, cẩn thận, không cần biết code.
+
+Yêu cầu ứng viên (chung)
+Sinh viên năm 3, năm 4 ngành CNTT hoặc liên quan.
+Có thể làm full-time tối thiểu 3 tháng.
+Đọc hiểu tài liệu tiếng Anh.
+Kỹ năng cần có
+Python, ReactJS, Kiểm thử phần mềm
+Quyền lợi ứng viên
+AI Engineer Intern: trợ cấp 5.000.000 VNĐ/tháng.
+Frontend Intern: trợ cấp 3.000.000 VNĐ/tháng.
+QA/Tester Intern: không có trợ cấp, hỗ trợ mộc thực tập.
+Được mentor hướng dẫn trực tiếp.
+Xét lên nhân viên chính thức sau kỳ thực tập.
+Địa điểm và thời gian
+Địa điểm làm việc
+Đà Nẵng: Tầng 4, Tòa nhà Sông Hàn Tech, 45 Bạch Đằng, Phường Hải Châu
+Thời gian làm việc
+Thứ 2 - Thứ 6 (từ 08:00 đến 17:00)
+Hạn nộp hồ sơ: 15/01/2027
+Cách thức ứng tuyển
+Ứng viên ghi rõ vị trí ứng tuyển trong tiêu đề email.
