@@ -156,3 +156,823 @@ thiếu salary max min, claude trả kqua null khi gặp th này (đã sửa)
 thiếu trường currency, claude sẽ tự động chuyển sang tiền vnd khi gặp th này (ko tối ưu nên thêm trường currency) (đã sửa)
 mâu thuẫn giữa mô tả địa điểm của claude và label  
 
+-----------------------------------------------------------------------
+ngày 5
+dùng và hiểu framework pydantic (dịch và xử lí json)
+
+tìm hiểu prompt chaining
+
+hiểu cache
+
+hiểu cấu trúc streaming claude trả ra
+
+uv run streaming.py
+===== Sự kiện 1: message_start =====
+{
+  "message": {
+    "id": "msg_bdrk_bgbltlp6vzfdm2w4zcdbgmxl5qmevxzl7drmfctwn3lekb6rnmnq",
+    "content": [],
+    "model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+    "role": "assistant",
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 23,
+      "output_tokens": 2,
+      "service_tier": "standard"
+    }
+  },
+  "type": "message_start"
+}
+===== Sự kiện 2: content_block_start =====
+{
+  "content_block": {
+    "text": "",
+    "type": "text"
+  },
+  "index": 0,
+  "type": "content_block_start"
+}
+===== Sự kiện 3: content_block_delta =====
+{
+  "delta": {
+    "text": "Stack (",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 4: content_block_delta =====
+{
+  "delta": {
+    "text": "ng",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 5: content_block_delta =====
+{
+  "delta": {
+    "text": "ă",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 6: content_block_delta =====
+{
+  "delta": {
+    "text": "n x",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 7: content_block_delta =====
+{
+  "delta": {
+    "text": "ế",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 8: content_block_delta =====
+{
+  "delta": {
+    "text": "p) là một cấu",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 9: content_block_delta =====
+{
+  "delta": {
+    "text": " trúc dữ liệ",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 10: content_block_delta =====
+{
+  "delta": {
+    "text": "u ho",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 11: content_block_delta =====
+{
+  "delta": {
+    "text": "ạ",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 12: content_block_delta =====
+{
+  "delta": {
+    "text": "t động theo",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 13: content_block_delta =====
+{
+  "delta": {
+    "text": " ng",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 14: content_block_delta =====
+{
+  "delta": {
+    "text": "uy",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 15: content_block_delta =====
+{
+  "delta": {
+    "text": "ên tắc",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 16: content_block_delta =====
+{
+  "delta": {
+    "text": " LIFO (Last In First",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 17: content_block_delta =====
+{
+  "delta": {
+    "text": " Out),",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 18: content_block_delta =====
+{
+  "delta": {
+    "text": " t",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 19: content_block_delta =====
+{
+  "delta": {
+    "text": "ức",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 20: content_block_delta =====
+{
+  "delta": {
+    "text": " là ph",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 21: content_block_delta =====
+{
+  "delta": {
+    "text": "ần",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 22: content_block_delta =====
+{
+  "delta": {
+    "text": " t",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 23: content_block_delta =====
+{
+  "delta": {
+    "text": "ử được",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 24: content_block_delta =====
+{
+  "delta": {
+    "text": " th",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 25: content_block_delta =====
+{
+  "delta": {
+    "text": "êm vào cuối c",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 26: content_block_delta =====
+{
+  "delta": {
+    "text": "ù",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+===== Sự kiện 27: content_block_stop =====
+{
+  "index": 0,
+  "type": "content_block_stop"
+}
+===== Sự kiện 28: message_delta =====
+{
+  "delta": {
+    "stop_reason": "max_tokens"
+  },
+  "type": "message_delta",
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 23,
+    "output_tokens": 60,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    }
+  }
+}
+===== Sự kiện 29: message_stop =====
+{
+  "type": "message_stop",
+  "usage": {
+    "input_tokens": 23,
+    "output_tokens": 60
+  }
+}
+
+cuonghuu@Miku MINGW64 /c/c/InterAI-IC/Week01-/llm-internship/bai_tap_tuan_2 (main)
+$ 
+
+vào b1 của dự án chat box
+
+thiết lập lớp llm client (chưa xong)
+
+----------------------------------
+ngày 6
+
+học lại kiến thức hôm qua:
+
+streaming
+khác nhau giữa stream dùng sdk và stream gốc
+stream sdk
+   with client.messages.stream(
+        model=model,
+        max_tokens=300,
+        system=system_prompt,
+        messages=messages,
+    ) as stream:
+ stream gốc
+ client.messages.create(
+        model=model,
+        max_tokens=300,
+        system=system_prompt,
+        messages=messages,
+        stream = true
+ )
+
+{
+  "message": {
+    "id": "msg_bdrk_5xpmyx5aaeinzm5zuynmyj2sztmw5p6rl5loq677q664twhtqupa",
+    "content": [],
+    "model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+    "role": "assistant",
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 50,
+      "output_tokens": 2,
+      "service_tier": "standard"
+    }
+  },
+  "type": "message_start"
+}
+{
+  "content_block": {
+    "text": "",
+    "type": "text"
+  },
+  "index": 0,
+  "type": "content_block_start"
+}
+{
+  "delta": {
+    "text": "X",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "X",
+  "snapshot": "X"
+}
+{
+  "delta": {
+    "text": "in chào! ",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "in chào! ",
+  "snapshot": "Xin chào! "
+}
+{
+  "delta": {
+    "text": "👋 ",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "👋 ",
+  "snapshot": "Xin chào! 👋 "
+}
+{
+  "delta": {
+    "text": "\n\nM",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "\n\nM",
+  "snapshot": "Xin chào! 👋 \n\nM"
+}
+{
+  "delta": {
+    "text": "ình là",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ình là",
+  "snapshot": "Xin chào! 👋 \n\nMình là"
+}
+{
+  "delta": {
+    "text": " tr",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": " tr",
+  "snapshot": "Xin chào! 👋 \n\nMình là tr"
+}
+{
+  "delta": {
+    "text": "ợ giảng lập tr",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ợ giảng lập tr",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập tr"
+}
+{
+  "delta": {
+    "text": "ình,",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ình,",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình,"
+}
+{
+  "delta": {
+    "text": " s",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": " s",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, s"
+}
+{
+  "delta": {
+    "text": "ẵ",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ẵ",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵ"
+}
+{
+  "delta": {
+    "text": "n sàng giúp b",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "n sàng giúp b",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp b"
+}
+{
+  "delta": {
+    "text": "ạn với",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ạn với",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với"
+}
+{
+  "delta": {
+    "text": " các câu hỏi về",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": " các câu hỏi về",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về"
+}
+{
+  "delta": {
+    "text": " code",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": " code",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code"
+}
+{
+  "delta": {
+    "text": ", thu",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": ", thu",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thu"
+}
+{
+  "delta": {
+    "text": "ật toán, debug",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ật toán, debug",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug"
+}
+{
+  "delta": {
+    "text": " ho",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": " ho",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug ho"
+}
+{
+  "delta": {
+    "text": "ặc b",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ặc b",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc b"
+}
+{
+  "delta": {
+    "text": "ất kỳ v",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ất kỳ v",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ v"
+}
+{
+  "delta": {
+    "text": "ấn đề l",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ấn đề l",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề l"
+}
+{
+  "delta": {
+    "text": "ập trình nào.",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ập trình nào.",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào."
+}
+{
+  "delta": {
+    "text": "\n\nCó",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "\n\nCó",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó"
+}
+{
+  "delta": {
+    "text": " g",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": " g",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó g"
+}
+{
+  "delta": {
+    "text": "ì m",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ì m",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó gì m"
+}
+{
+  "delta": {
+    "text": "ình",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ình",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó gì mình"
+}
+{
+  "delta": {
+    "text": " có",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": " có",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó gì mình có"
+}
+{
+  "delta": {
+    "text": " thể gi",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": " thể gi",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó gì mình có thể gi"
+}
+{
+  "delta": {
+    "text": "úp bạn h",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "úp bạn h",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó gì mình có thể giúp bạn h"
+}
+{
+  "delta": {
+    "text": "ô",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "ô",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó gì mình có thể giúp bạn hô"
+}
+{
+  "delta": {
+    "text": "m nay",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "m nay",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó gì mình có thể giúp bạn hôm nay"
+}
+{
+  "delta": {
+    "text": " không",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": " không",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó gì mình có thể giúp bạn hôm nay không"
+}
+{
+  "delta": {
+    "text": "? 😊",
+    "type": "text_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+{
+  "type": "text",
+  "text": "? 😊",
+  "snapshot": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó gì mình có thể giúp bạn hôm nay không? 😊"
+}
+{
+  "index": 0,
+  "type": "content_block_stop",
+  "content_block": {
+    "text": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó gì mình có thể giúp bạn hôm nay không? 😊",
+    "type": "text"
+  }
+}
+{
+  "delta": {
+    "stop_reason": "end_turn"
+  },
+  "type": "message_delta",
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 50,
+    "output_tokens": 106,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    }
+  }
+}
+{
+  "type": "message_stop",
+  "message": {
+    "id": "msg_bdrk_5xpmyx5aaeinzm5zuynmyj2sztmw5p6rl5loq677q664twhtqupa",
+    "content": [
+      {
+        "text": "Xin chào! 👋 \n\nMình là trợ giảng lập trình, sẵn sàng giúp bạn với các câu hỏi về code, thuật toán, debug hoặc bất kỳ vấn đề lập trình nào.\n\nCó gì mình có thể giúp bạn hôm nay không? 😊",
+        "type": "text"
+      }
+    ],
+    "model": "anthropic.claude-haiku-4-5-20251001-v1:0",
+    "role": "assistant",
+    "stop_reason": "end_turn",
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 50,
+      "output_tokens": 106,
+      "service_tier": "standard"
+    }
+  }
+}
+
+
+
+tự code llm client theo cách viết của mình (AI hỗ trợ ý tưởng chung, logic tự viết)
+

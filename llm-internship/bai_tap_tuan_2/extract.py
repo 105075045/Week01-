@@ -65,7 +65,7 @@ for path in sorted((BASE / "data").glob("jd_*.txt")):
     Bạn là một chuyển gia phân tích thông tin tuyển dụng từ các trang đăng thông tin tuyển dụng (JD)
     Ngôn ngữ sử dụng của bạn là Tiếng Việt. Nếu Bạn gặp thông tin từ ngôn ngữ khác hãy dịch sang Tiếng Việt
     # Dữ liệu bạn được cung cấp
-    Bạn được cung cấp một tin tuyển dụng (JD), được đặt trong cặp thẻ xml <jd>...<jd>
+    Bạn được cung cấp một tin tuyển dụng (JD), được đặt trong cặp thẻ xml <jd>...</jd>
     # Nhiệm vụ của bạn
     Bạn hãy phân tích nội dung tuyển dụng được cung cấp và trích xuất thông tin theo đúng schema json định nghĩa bên dưới.
     # Định dạng dữ liệu bạn sinh ra
