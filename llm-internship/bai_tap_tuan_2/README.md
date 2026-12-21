@@ -976,3 +976,18 @@ stream sdk
 
 tự code llm client theo cách viết của mình (AI hỗ trợ ý tưởng chung, logic tự viết)
 
+------------------------------
+
+ngày 7
+
+Hoàn thiện lớp llm client
+
+----------------------------
+Ngày 8
+------------------------
+Ngày 9
+
+tối ưu lại một số phần llm client
+học lại sql ( key, mối quan hệ,)
+tke dữ liệu
+lam quen sqlite
