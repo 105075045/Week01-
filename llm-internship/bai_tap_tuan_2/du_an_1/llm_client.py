@@ -130,9 +130,9 @@ def hien_thi(llm):
     # if manh.type == "message_stop":
     #     print(manh.message.content[0].model_dump_json(indent=2, exclude_none=True))
 
-# if __name__ == "__main__":
-#     hien_thi(get_client("fake"))
-#     hien_thi(get_client("claude"))
+if __name__ == "__main__":
+    hien_thi(get_client("fake"))
+    hien_thi(get_client("claude"))
 
     
 
