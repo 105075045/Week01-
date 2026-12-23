@@ -991,3 +991,6 @@ tối ưu lại một số phần llm client
 học lại sql ( key, mối quan hệ,)
 tke dữ liệu
 lam quen sqlite
+---------------------------
+Ngày 10
+Hoàn thiện giao diện Streamlit

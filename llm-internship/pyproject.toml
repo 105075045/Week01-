@@ -12,6 +12,7 @@ dependencies = [
     "google-genai>=3.8.0",
     "numpy>=2.5.5",
     "python-dotenv>=1.2.4",
+    "streamlit>=1.69.0",
     "tiktoken>=0.14.0",
 ]
 
